@@ -29,16 +29,17 @@ A studio known for strange ideas: concepts specific enough that no neighboring s
 
 ## Capabilities and Constraints
 
-Catalog (source: YouTube channel descriptions as of 2026-11-17, the current site, and the developer). The catalog grows often. Unannounced games stay out of this repository (it is public) until the developer announces them.
+Catalog (source: the developer's press-kit fact sheets of 2026-11-28, the live Steam pages, and the YouTube channel). Each game's _games/<slug>.md is the live record. The catalog grows often. Unannounced games stay out of this repository (it is public) until the developer announces them.
 
 | Game | Status | Store | Trailer(s) on YouTube |
 |---|---|---|---|
 | Typers Combat | Out now. Released March 6, 2026. $5.99 on Steam/Epic, free on Android | Steam 4351960, Epic, Google Play (com.guyverphd.typerscombat) | IhHbE_3vkW4 (official), 5LAaaWLn0pw (update, free on Android) |
 | Typomon Hunter | Out now on Steam; 2.0 update; 93 species with pixel art (ASCII option kept) | Steam 4429150 | mnfoTU5KpaA (2.0), A8PdDQKoWnQ (original) |
-| Outbreak: Type Z | Coming soon. Zombie typing game, story campaign plus Last Stand mode | Steam 4468060 | 8oEMsCMf-yQ (Last Stand) |
+| Outbreak: Type Z | Coming soon to Early Access. Zombie typing game, story campaign plus Last Stand mode | Steam 4468060 | 8oEMsCMf-yQ (Last Stand) |
 | Typers Combat 2: Type Harder | Coming 2027. 3D typing fighting game: story mode, 10 bonus stages, custom fighter, 90+ executions | Steam 5431760 | VSwJLIRWDoU (official, gore off) |
 | Splatterdunk | Coming Q2 2027. 90s-arcade mutant monster basketball, 2v2 or 3v3, trick dunks, fatalities, up to 6 local players | Steam 5535250 | G5AJTYUbXP0 |
-| Graftlands | Coming to Early Access. Body-grid auto-battler: 400+ parts, 22 starting mutants | Steam 5551850 | GTLaHuImpvQ (gameplay) |
+| Graftlands | Coming to Early Access; free demo out now. Body-grid auto-battler: 400+ parts, 22 starting mutants | Steam 5551850 | GTLaHuImpvQ (gameplay, low gore) |
+| Gacha Gacha Pon! | Announced 2026-11; coming soon, free demo out now. Cozy roguelite about capsule toys; no in-game purchases | Steam 5640960 | AFjdeBwH3ZQ (official), Csdw0H6WpoE (gameplay) |
 | Collateral Glory | Coming soon. 2-player online co-op mech satire | Steam 5460140 | BnDokx4N1RE (official), h-9aV_8XlKY (finishers) |
 | Queenright: A Beekeeping Simulator | Coming soon | Steam 5431710 | 7BS-K1jDF4w (announcement), PT_3qP_GjfI |
 
@@ -48,11 +49,10 @@ Non-game project, confirmed to appear on the site in its own area (not mixed int
 
 Constraints:
 - Static HTML/CSS/JS on GitHub Pages; no build step today.
-- Existing per-game press kits live at typerscombat.html and typomonhunter.html but are not linked from the current homepage, and the Typomon Hunter kit still says "Coming Soon".
+- Every game's press kit page is generated at /games/<slug>/ from _games/<slug>.md. The developer's full press-kit ZIP and fact-sheet PDF for each game are hosted at assets/games/<slug>/press/. Old typerscombat.html and typomonhunter.html redirect.
 - Privacy.html exists; the site footer links an external privacy policy instead.
 
 Open decisions:
-- Whether every game gets a full press kit page or a shared kit format.
 
 ## Brand Commitments
 
@@ -69,7 +69,7 @@ Open decisions:
 - Key art and logos in assets/ for Typers Combat, Typomon Hunter and Outbreak: Type Z; capsules, screenshots and creature art in images/ (mostly Typers Combat and Typomon Hunter).
 - Official Steam art for all eight games (main capsule, header capsule, library capsule, library hero) from the developer's update pack, plus Steam screenshots, in assets/games/<slug>/. Trailer posters in assets/posters/ (from the developer's YouTube thumbnails).
 - Official studio logo (1254, 512, 180, 32 px; opaque, navy background, no transparent or SVG version yet) and YouTube banner in assets/brand/.
-- Press kit facts in typerscombat.html and typomonhunter.html (solo dev, release date, pricing).
+- The developer's press kits (2026-11-28) for all nine games: fact-sheet PDF, screenshots, GIFs, key art, logos. Fact sheets carry content notes saying which screenshots show gore.
 - No press quotes, review scores, awards, sales or player counts on record. Do not invent any.
 
 ## Product Principles
