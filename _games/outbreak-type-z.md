@@ -1,9 +1,9 @@
 ---
 title: "Outbreak: Type Z"
 order: 5
-band: soon
-status: Early Access coming soon
-release: Coming soon to Early Access
+band: next
+status: Early Access in 2027
+release: 2027 (Early Access)
 platforms: PC (Steam)
 price: To be announced
 genre: Zombie typing action

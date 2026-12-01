@@ -1,10 +1,10 @@
 ---
 title: Gacha Gacha Pon!
 order: 3
-band: soon
+band: demo
 featured: true
-status: Coming soon, free demo out now
-release: Coming soon (free demo out now)
+status: Coming 2027, free demo out now
+release: 2027 (free demo out now)
 platforms: PC (Steam)
 price: To be announced. No purchases inside the game
 genre: Cozy roguelite about capsule toys

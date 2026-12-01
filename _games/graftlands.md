@@ -1,9 +1,9 @@
 ---
 title: Graftlands
 order: 4
-band: soon
-status: Early Access coming soon, free demo out now
-release: Coming soon (Early Access), free demo out now
+band: demo
+status: Early Access in 2027, free demo out now
+release: 2027 (Early Access), free demo out now
 platforms: PC (Steam)
 price: To be announced
 genre: Body-grid auto-battler
