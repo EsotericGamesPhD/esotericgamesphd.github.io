@@ -141,7 +141,7 @@ p { margin: 0; }
 .sky { position: relative; display: grid; gap: 4px; }
 .sky-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
 .sky-lines path { fill: none; stroke: var(--gold); stroke-opacity: 0.22; stroke-width: 1; }
-.band { display: grid; grid-template-columns: 112px 1fr; align-items: center; min-height: 92px; border-top: 1px dashed var(--rule); }
+.band { display: grid; grid-template-columns: 112px 1fr; align-items: center; min-height: 104px; border-top: 1px dashed var(--rule); }
 .band:first-of-type { border-top: 0; }
 .band-label {
   color: var(--gold-soft); font: 600 0.8125rem/1.2 var(--display); letter-spacing: 0.14em; text-transform: uppercase;
@@ -154,8 +154,8 @@ p { margin: 0; }
   color: var(--gold); text-decoration: none; border-radius: 6px;
 }
 .band--out .star { --size: 46px; --glow: 1; }
-.band--soon .star { --size: 34px; --glow: 0.92; }
-.band--next .star { --size: 28px; --glow: 0.8; }
+.band--demo .star, .band--soon .star { --size: 36px; --glow: 0.95; }
+.band--next .star { --size: 28px; --glow: 0.82; }
 .band--works .star { --size: 22px; --glow: 0.62; }
 .star .sparkle {
   width: var(--size); height: var(--size); opacity: var(--glow);
@@ -348,7 +348,7 @@ p { margin: 0; }
   .stars { flex-wrap: wrap; justify-content: flex-start; gap: 4px 0; }
   .stars li { transform: none; flex: 0 0 33.33%; }
   .star { min-width: 0; }
-  .band--soon .stars li { flex-basis: 50%; }
+  .band--demo .stars li, .band--soon .stars li { flex-basis: 50%; }
   .sky-lines { display: none; }
   .spot { grid-template-columns: 1fr; }
   .game-row { grid-template-columns: 1fr; padding: 26px 0; }

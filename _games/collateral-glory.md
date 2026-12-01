@@ -1,9 +1,9 @@
 ---
 title: Collateral Glory
 order: 6
-band: soon
-status: Coming soon
-release: Coming soon
+band: next
+status: Coming 2027
+release: "2027"
 platforms: PC (Steam)
 price: To be announced
 genre: Two-pilot giant-robot comedy brawler

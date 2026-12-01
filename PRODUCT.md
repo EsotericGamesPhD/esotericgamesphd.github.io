@@ -29,19 +29,19 @@ A studio known for strange ideas: concepts specific enough that no neighboring s
 
 ## Capabilities and Constraints
 
-Catalog (source: the developer's press-kit fact sheets of 2026-11-28, the live Steam pages, and the YouTube channel). Each game's _games/<slug>.md is the live record. The catalog grows often. Unannounced games stay out of this repository (it is public) until the developer announces them.
+Catalog (source: the developer's press-kit fact sheets of 2026-11-28, the live Steam pages, and the YouTube channel). Each game's _games/<slug>.md is the live record. Release windows (2027 for every unreleased game) confirmed by the developer 2026-11-30; Steam pages may still say "Coming soon". The catalog grows often. Unannounced games stay out of this repository (it is public) until the developer announces them.
 
 | Game | Status | Store | Trailer(s) on YouTube |
 |---|---|---|---|
 | Typers Combat | Out now. Released March 6, 2026. $5.99 on Steam/Epic, free on Android | Steam 4351960, Epic, Google Play (com.guyverphd.typerscombat) | IhHbE_3vkW4 (official), 5LAaaWLn0pw (update, free on Android) |
 | Typomon Hunter | Out now on Steam; 2.0 update; 93 species with pixel art (ASCII option kept) | Steam 4429150 | mnfoTU5KpaA (2.0), A8PdDQKoWnQ (original) |
-| Outbreak: Type Z | Coming soon to Early Access. Zombie typing game, story campaign plus Last Stand mode | Steam 4468060 | 8oEMsCMf-yQ (Last Stand) |
+| Outbreak: Type Z | Early Access in 2027. Zombie typing game, story campaign plus Last Stand mode | Steam 4468060 | 8oEMsCMf-yQ (Last Stand) |
 | Typers Combat 2: Type Harder | Coming 2027. 3D typing fighting game: story mode, 10 bonus stages, custom fighter, 90+ executions | Steam 5431760 | VSwJLIRWDoU (official, gore off) |
 | Splatterdunk | Coming Q2 2027. 90s-arcade mutant monster basketball, 2v2 or 3v3, trick dunks, fatalities, up to 6 local players | Steam 5535250 | G5AJTYUbXP0 |
-| Graftlands | Coming to Early Access; free demo out now. Body-grid auto-battler: 400+ parts, 22 starting mutants | Steam 5551850 | GTLaHuImpvQ (gameplay, low gore) |
-| Gacha Gacha Pon! | Announced 2026-11; coming soon, free demo out now. Cozy roguelite about capsule toys; no in-game purchases | Steam 5640960 | AFjdeBwH3ZQ (official), Csdw0H6WpoE (gameplay) |
-| Collateral Glory | Coming soon. 2-player online co-op mech satire | Steam 5460140 | BnDokx4N1RE (official), h-9aV_8XlKY (finishers) |
-| Queenright: A Beekeeping Simulator | Coming soon | Steam 5431710 | 7BS-K1jDF4w (announcement), PT_3qP_GjfI |
+| Graftlands | Early Access in 2027; free demo out now. Body-grid auto-battler: 400+ parts, 22 starting mutants | Steam 5551850 | GTLaHuImpvQ (gameplay, low gore) |
+| Gacha Gacha Pon! | Announced 2026-11; coming 2027, free demo out now. Cozy roguelite about capsule toys; no in-game purchases | Steam 5640960 | AFjdeBwH3ZQ (official), Csdw0H6WpoE (gameplay) |
+| Collateral Glory | Coming 2027. 2-player online co-op mech satire | Steam 5460140 | BnDokx4N1RE (official), h-9aV_8XlKY (finishers) |
+| Queenright: A Beekeeping Simulator | Coming 2027 | Steam 5431710 | 7BS-K1jDF4w (announcement), PT_3qP_GjfI |
 
 Non-game project, confirmed to appear on the site in its own area (not mixed into the games):
 

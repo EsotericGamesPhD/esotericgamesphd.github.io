@@ -2,9 +2,9 @@
 title: Queenright
 subtitle: A Beekeeping Simulator
 order: 7
-band: soon
-status: Coming soon
-release: Coming soon
+band: next
+status: Coming 2027
+release: "2027"
 platforms: PC (Steam)
 price: To be announced
 genre: Beekeeping simulator

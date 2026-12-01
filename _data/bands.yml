@@ -1,6 +1,9 @@
 # The constellation's rows, nearest to release first. Each game's `band` must match an id here.
+# Rows with no games are skipped.
 - id: out
   label: Out now
+- id: demo
+  label: Free demo out now
 - id: soon
   label: Coming soon
 - id: next
