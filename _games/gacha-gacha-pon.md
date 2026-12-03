@@ -31,7 +31,7 @@ features:
   - Versus against a CPU rival cranking the same capsules in the same order
   - No real money, ever. There are no purchases inside the game
 trailers:
-  - { id: AFjdeBwH3ZQ, title: Official Trailer }
+  - { id: 2Zg97EqNunU, title: Official Trailer }
   - { id: Csdw0H6WpoE, title: Gameplay Trailer }
 extra_assets:
   - { label: Logo, file: logo.png }

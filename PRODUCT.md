@@ -39,7 +39,7 @@ Catalog (source: the developer's press-kit fact sheets of 2026-11-28, the live S
 | Typers Combat 2: Type Harder | Coming 2027. 3D typing fighting game: story mode, 10 bonus stages, custom fighter, 90+ executions | Steam 5431760 | VSwJLIRWDoU (official, gore off) |
 | Splatterdunk | Coming Q2 2027. 90s-arcade mutant monster basketball, 2v2 or 3v3, trick dunks, fatalities, up to 6 local players | Steam 5535250 | G5AJTYUbXP0 |
 | Graftlands | Early Access in 2027; free demo out now. Body-grid auto-battler: 400+ parts, 22 starting mutants | Steam 5551850 | GTLaHuImpvQ (gameplay, low gore) |
-| Gacha Gacha Pon! | Announced 2026-11; coming 2027, free demo out now. Cozy roguelite about capsule toys; no in-game purchases | Steam 5640960 | AFjdeBwH3ZQ (official), Csdw0H6WpoE (gameplay) |
+| Gacha Gacha Pon! | Announced 2026-11; coming 2027, free demo out now. Cozy roguelite about capsule toys; no in-game purchases | Steam 5640960 | 2Zg97EqNunU (official; replaced the now-unlisted AFjdeBwH3ZQ), Csdw0H6WpoE (gameplay) |
 | Collateral Glory | Coming 2027. 2-player online co-op mech satire | Steam 5460140 | BnDokx4N1RE (official), h-9aV_8XlKY (finishers) |
 | Queenright: A Beekeeping Simulator | Coming 2027 | Steam 5431710 | 7BS-K1jDF4w (announcement), PT_3qP_GjfI |
 

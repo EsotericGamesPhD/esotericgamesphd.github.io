@@ -11,7 +11,7 @@ body_class: kit
         <h1>{{ g.title }}{% if g.subtitle %}<span class="subtitle">{{ g.subtitle }}</span>{% endif %}</h1>
         <p class="kit-hook">{{ g.hook }}</p>
         <div class="actions">
-          {% include store-button.html game=g %}
+          {% include store-button.html game=g utm="presskit" %}
           {%- if g.kit_mb %}
           <a class="btn ghost" href="/assets/games/{{ g.slug }}/press/{{ g.slug }}-press-kit.zip" download>Full press kit (ZIP, {{ g.kit_mb }} MB)</a>
           {%- endif %}
@@ -22,6 +22,12 @@ body_class: kit
       </div>
     </div>
   </header>
+
+  {%- if g.steam %}
+  <section class="kit-steam" aria-label="{{ g.title }} on Steam">
+    {% include steam-widget.html game=g %}
+  </section>
+  {%- endif %}
 
   <div class="kit-body">
     <section class="kit-facts" aria-labelledby="facts-title">
@@ -44,10 +50,10 @@ body_class: kit
         <div><dt>Controls</dt><dd>{{ g.controls }}</dd></div>
         {%- endif %}
         {%- if g.stores %}
-        <div><dt>Stores</dt><dd>{% for s in g.stores %}<a href="{{ s.url }}">{{ s.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
+        <div><dt>Stores</dt><dd>{% for s in g.stores %}<a href="{{ s.url }}{% if s.label == 'Steam' %}?utm_source=presskit{% endif %}">{{ s.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>
         {%- endif %}
         {%- if g.demo %}
-        <div><dt>Demo</dt><dd>Free demo out now on <a href="{{ g.stores[0].url }}">the Steam page</a></dd></div>
+        <div><dt>Demo</dt><dd>Free demo out now on <a href="{{ g.stores[0].url }}?utm_source=presskit">the Steam page</a></dd></div>
         {%- endif %}
         {%- if g.kit_mb %}
         <div><dt>Fact sheet</dt><dd><a href="/assets/games/{{ g.slug }}/press/{{ g.slug }}-fact-sheet.pdf">PDF</a></dd></div>
